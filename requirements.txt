@@ -9,7 +9,7 @@ edge-tts==7.4.2
 frozenlist==1.8.0
 idna==3.22
 lxml==6.2.1
-multidict==7.2.1
+multidict==7.3.0
 propcache==0.5.4
 six==1.17.0
 soupsieve==4.1.5
